@@ -1,0 +1,38 @@
+{
+  "name": "prism",
+  "private": true,
+  "description": "Discord Activity para compartilhamento de tela, áudio da aba e webcams usando WebCodecs e Cloudflare Durable Objects.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HevMax/Prism.git"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "npm run build && wrangler dev",
+    "test": "npm run build && npm run test:unit && npm run test:auth && npm run test:smoke",
+    "test:unit": "node --test capture.test.mjs video-capture.test.mjs video-adaptive.test.mjs video-protocol.test.mjs audio.test.mjs source-protocol.test.mjs usage-policy.test.mjs",
+    "test:smoke": "node scripts/test-smoke.mjs",
+    "test:auth": "wrangler deploy --dry-run --outdir .wrangler/phase2-test-build && node --test auth.sessions.test.mjs auth.integration.test.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@discord/embedded-app-sdk": "^2.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "miniflare": "5.20261217.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "wrangler": "^4.177.0",
+    "ws": "^8.23.4"
+  }
+}

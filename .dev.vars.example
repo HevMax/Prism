@@ -1,0 +1,4 @@
+# Local only. Replace with your own Discord application's credentials.
+# Never commit the completed .dev.vars file.
+DISCORD_CLIENT_SECRET=replace-with-your-client-secret
+DISCORD_BOT_TOKEN=replace-with-your-bot-token
