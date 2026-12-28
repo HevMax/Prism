@@ -23,7 +23,7 @@ Capturar tela ou webcam depende de ação e permissão do usuário no navegador.
 
 ## 3. Limites e gratuidade da versão atual
 
-O limite por sala é de uma transmissão de tela e até três webcams, com no máximo 12 conexões de espectadores. A tela tem alvo de até 30 FPS; as webcams, até 15 FPS. Resolução e qualidade podem ser reduzidas pelo aplicativo para controlar recursos. São limites ou alvos, não garantias de desempenho.
+O limite por sala é de uma transmissão de tela com até três webcams, ou até duas transmissões de tela sem webcams, com no máximo 12 conexões de espectadores. Ao conectar o segundo transmissor de tela, as webcams ativas são encerradas e permanecem indisponíveis até uma tela sair. No modo de duas telas, ambas ficam limitadas a 720p e até 30 FPS. As webcams têm alvo de até 15 FPS. Resolução e qualidade podem ser reduzidas pelo aplicativo para controlar recursos. São limites ou alvos, não garantias de desempenho.
 
 O PRISM não cobra assinatura ou taxa de uso nesta versão. Isso não altera custos de internet, dispositivos, Discord ou outros serviços contratados diretamente pelo usuário.
 
