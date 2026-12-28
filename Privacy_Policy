@@ -1,59 +1,86 @@
-# Prims — Privacy Policy
+# PRISM — Política de Privacidade
 
-**Last updated: December 27, 2026**
+Última atualização: 27 de dezembro de 2026.
 
-## 1. Introduction
+## 1. Responsável e alcance
 
-Prims is a private Discord application designed for real-time screen sharing, audio, video, and webcam streaming among authorized friends.
+O PRISM é um aplicativo independente mantido pelo desenvolvedor HevMax para uso pessoal no Discord. Permite compartilhar uma tela com áudio da aba e até três webcams entre participantes da mesma Activity.
 
-This Privacy Policy explains how information is handled when using the application.
+Responsável pelo aplicativo: HevMax, desenvolvedor do PRISM.
+Contato para privacidade e exercício de direitos:
 
-## 2. Data Processing
+- E-mail: hevelenaraujo@gmail.com
+- Discord: .maximo_h
 
-Prims temporarily processes information necessary to establish and maintain real-time streaming connections.
+Esta política descreve o tratamento feito pelo PRISM. Discord e Cloudflare também tratam informações para prestar seus próprios serviços. O PRISM não é um produto oficial dessas empresas.
 
-This may include:
+## 2. Dados tratados e finalidades
 
-- Audio and video streams.
-- Screen-sharing and webcam content.
-- Technical connection information.
-- Discord identifiers required for application functionality.
+- **Identidade:** identificador da conta e nome de usuário ou de exibição, obtidos pela autorização OAuth2 do Discord. Servem para identificar participantes, nomear suas fontes e verificar acesso. A autorização de perfil pode disponibilizar outros campos básicos ao SDK; o banco de sessões utiliza identificador e nome.
+- **Participação:** identificadores da instância da Activity, canal e, quando presente, servidor Discord. O backend consulta o Discord para verificar a participação e autorizar conexões. Não existe uma lista fixa de amigos mantida pelo PRISM: o acesso depende da participação na Activity e das permissões do Discord.
+- **Mídia escolhida:** imagem da tela, janela ou aba compartilhada, áudio da aba quando habilitado e imagem da webcam. A mídia passa pelo servidor de retransmissão para chegar aos participantes autorizados.
+- **Sessão e segurança:** tokens, prazos de validade, vínculos entre Activity e transmissor, identificadores de fontes e controles de frequência, necessários à autenticação e prevenção de reutilização de links.
+- **Operação:** solicitações, endereços de rede processados pela infraestrutura, informações do navegador, horários, erros, FPS e medições de conexão podem ser tratados para funcionamento, segurança e diagnóstico. Os registros operacionais da Cloudflare estão habilitados.
 
-## 3. Data Storage and Retention
+O PRISM não solicita a senha do Discord, não lê o histórico de mensagens e não pede acesso à lista de contatos. Não utiliza esses dados para publicidade, venda de informações, perfis comerciais ou treinamento de modelos de inteligência artificial.
 
-Prims does not intentionally maintain a database of personal user information.
+## 3. Captura e destinatários
 
-The application does not record, archive, or permanently store audio, video, screen-sharing content, webcam content, or user messages.
+Compartilhar tela ou ativar webcam exige ação do usuário e a permissão correspondente no navegador. O áudio é limitado à aba escolhida quando a opção de compartilhar áudio está marcada. Janelas ou tela inteira são transmitidas sem áudio nesta versão.
 
-Streaming data is processed in real time to provide the requested functionality.
+O PRISM não solicita acesso direto ao microfone; a webcam transmite somente imagem. Sons e vozes que já façam parte do conteúdo da aba compartilhada poderão ser retransmitidos junto com ela.
 
-## 4. Data Sharing
+Os demais participantes autorizados da mesma Activity recebem a mídia e a identificação das fontes. Novos participantes podem entrar durante a transmissão. Confira quem está na Activity e as permissões do canal antes de compartilhar informações sensíveis.
 
-Prims does not sell personal information or use it for advertising, profiling, or commercial analytics.
+O PRISM não oferece gravação de mídia, mas não impede que destinatários façam capturas ou gravações por outros meios. Avalie as autorizações das pessoas envolvidas e evite transmitir conteúdo confidencial.
 
-Streamed content is transmitted to authorized participants as required to provide the service.
+## 4. Armazenamento e retenção
 
-## 5. Third-Party Services
+**Mídia:** áudio, vídeo e webcam são processados em trânsito e em buffers temporários. O código do PRISM não grava nem arquiva esses conteúdos no banco, em arquivos ou em um histórico de transmissões. Isso não significa ausência de metadados ou registros técnicos.
 
-Prims operates in connection with Discord and may rely on technical communication infrastructure.
+**Banco na Cloudflare:** armazena identificador e nome do participante, função da sessão, identificadores da sala, prazos e vínculos de autorização. Os tokens próprios do PRISM são armazenados no servidor como hashes, e não como seus valores originais.
 
-These third-party services may process information according to their respective privacy policies.
+- Sessões do PRISM têm validade de até 30 minutos; o transmissor não ultrapassa a sessão da Activity que o originou.
+- Links para vincular o transmissor são de uso único e valem até 60 segundos; tickets de conexão são de uso único e valem até 30 segundos.
+- O logout remove as sessões correspondentes. Uma rotina periódica apaga registros vencidos, dependendo da disponibilidade da infraestrutura; vencimento e exclusão física não são necessariamente simultâneos.
+- Identificadores da instância, canal e servidor podem permanecer como metadados da sala após as sessões. A implementação atual não define exclusão automática por prazo desse registro; sua exclusão pode ser solicitada ao responsável.
 
-Discord Privacy Policy:
-https://discord.com/privacy
+**Navegador:** o token OAuth do Discord e a sessão do PRISM podem ficar em sessionStorage para restaurar uma sessão válida da mesma Activity. Esses dados acompanham o contexto de navegação, não uma preferência permanente em localStorage. O transmissor usa cookies necessários protegidos por HttpOnly, Secure e SameSite, separados entre tela e webcam. Sessões inválidas deixam de autorizar acesso mesmo que dados locais ainda existam. Fechar o contexto, encerrar a sessão e limpar dados do site podem remover esses registros, conforme o navegador.
 
-## 6. Security
+**Logs:** a Cloudflare pode guardar URLs, horários, resultados e metadados de solicitações e erros. A retenção segue o plano e a configuração do provedor, conforme sua documentação de observabilidade. Esses logs não são gravações dos quadros ou do áudio. Solicitações de suporte e situações de segurança ou obrigação legal podem exigir retenção específica, a ser informada pelo responsável. Não envie senhas, tokens ou conteúdo confidencial por URLs ou pedidos de suporte.
 
-Prims is intended for restricted, private use. Reasonable measures are taken to limit unauthorized access. However, no internet-based communication system can guarantee absolute security.
+## 5. Compartilhamento e processamento internacional
 
-## 7. User Privacy Rights
+O funcionamento envolve Discord, para autenticação, perfil, participação e acesso à Activity; Cloudflare, para hospedagem, conexões, retransmissão, banco e logs; e participantes da mesma Activity, que recebem o conteúdo compartilhado.
 
-Users may stop using the application at any time and contact the developer regarding privacy concerns or applicable data protection rights.
+O desenvolvedor pode acessar dados técnicos e de sessão para operar o serviço ou atender solicitações. Informações poderão ser fornecidas quando houver obrigação legal ou necessidade legítima de proteger o serviço e os direitos envolvidos, observada a legislação aplicável. Não há venda de dados nem compartilhamento com redes de anúncios.
 
-## 8. Changes to This Policy
+Os provedores podem processar dados em outros países. As condições de tratamento, proteção e transferência internacional de cada um constam nas políticas indicadas ao final deste documento.
 
-This Privacy Policy may be updated if the application's functionality or data processing practices change.
+## 6. Segurança e escolhas do usuário
 
-## 9. Contact
+São utilizados HTTPS/WSS, validação de participação no Discord, sessões com validade e autorizações de uso único. A mídia passa pelo servidor de retransmissão da Cloudflare; isso não constitui garantia de criptografia ponta a ponta. Nenhum sistema elimina todos os riscos.
 
-For privacy-related questions or requests, please contact the developer through Discord: [Discord username].
+Você pode parar a captura pelo navegador, encerrar o transmissor, sair pelo botão da Activity ou revogar o aplicativo nas configurações do Discord. Sair pelo botão da Activity revoga também seus transmissores vinculados. Apenas fechar uma janela não equivale necessariamente a revogar todas as outras sessões. A participação é revalidada periodicamente, sujeita a atrasos de rede e disponibilidade.
+
+## 7. Direitos e solicitações
+
+O tratamento é limitado ao funcionamento solicitado, à segurança e às obrigações aplicáveis. Autorizações de captura podem ser retiradas a qualquer momento. Quando a legislação exigir consentimento específico, ele deverá ser solicitado separadamente: esta política não autoriza genericamente novos usos.
+
+Conforme a legislação aplicável, você pode solicitar confirmação e acesso, correção, informações sobre compartilhamento, exclusão ou anonimização quando cabível, além de esclarecimentos sobre consentimento e oposição ao tratamento. Utilize o contato da seção 1. Poderá ser necessário confirmar sua identidade proporcionalmente, sem solicitar sua senha ou token do Discord.
+
+Excluir dados sob controle do PRISM não apaga automaticamente dados mantidos por participantes ou pelos provedores em suas atividades próprias. O responsável explicará eventuais limites, retenções legalmente necessárias e encaminhamentos. Você pode procurar a Autoridade Nacional de Proteção de Dados quando aplicável.
+
+## 8. Idade e alterações
+
+É necessário atender à idade mínima do Discord e às regras locais, com participação do responsável legal quando necessária. O aplicativo não é dirigido a pessoas abaixo da idade permitida.
+
+Mudanças relevantes no serviço ou tratamento serão refletidas nesta política e em sua data de revisão. Alterações que exijam nova autorização não serão consideradas consentidas apenas porque esta página mudou.
+
+## 9. Referências
+
+- Termos do PRISM: https://github.com/HevMax/Prism/blob/main/Termos_de_Servi%C3%A7o
+- Discord: https://discord.com/privacy
+- Cloudflare: https://www.cloudflare.com/privacypolicy/
+- Logs da Cloudflare: https://developers.cloudflare.com/workers/observability/logs/workers-logs/
+- LGPD: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm

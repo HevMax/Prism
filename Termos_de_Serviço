@@ -1,46 +1,69 @@
-# Prims — Terms of Service
+# PRISM — Termos de Serviço
 
-**Last updated: December 27, 2026**
+Última atualização: 27 de dezembro de 2026.
 
-## 1. Acceptance of Terms
+## 1. Aplicativo e responsável
 
-By accessing or using Prims, you agree to these Terms of Service.
+O PRISM é um aplicativo independente mantido por HevMax para compartilhamento pessoal de tela, áudio da aba e imagem de webcam entre participantes da mesma Activity do Discord. Não é um serviço oficial do Discord, da Cloudflare ou de plataformas de mídia.
 
-## 2. Description of Service
+Contato do responsável:
 
-Prims is a privately developed Discord application designed to enable real-time screen sharing, audio, video, and webcam streaming among friends.
+- E-mail: hevelenaraujo@gmail.com
+- Discord: .maximo_h
 
-The application is intended for personal, non-commercial use.
+Ao usar o PRISM, observe estes termos, a legislação aplicável e os termos e regras do Discord. Se não concordar, interrompa o uso. Nenhuma disposição elimina direitos que a lei não permita afastar.
 
-## 3. Acceptable Use
+## 2. Acesso e permissões
 
-Users must:
+É necessário autenticar-se com o Discord e participar da Activity correspondente. O PRISM não mantém uma lista fixa de amigos. A entrada depende também das permissões e funcionalidades do Discord; o caráter pessoal de uma sala não garante que somente pessoas previamente conhecidas poderão entrar.
 
-- Comply with applicable laws and Discord's Terms of Service and Community Guidelines.
-- Respect the privacy and consent of other participants.
-- Obtain appropriate permission before transmitting third-party content.
-- Not use the application for unauthorized surveillance, harassment, or illegal activities.
+Atenda à idade mínima do Discord e à legislação local, com autorização ou acompanhamento de responsável legal quando exigido. Não compartilhe sessões, tokens ou links de abertura do transmissor. O PRISM não solicita sua senha do Discord.
 
-## 4. Content and Streaming
+Capturar tela ou webcam depende de ação e permissão do usuário no navegador. Não há captura direta de microfone: o som vem somente da aba compartilhada quando habilitado. A webcam transmite apenas imagem. O compartilhamento pode ser interrompido a qualquer momento.
 
-Prims does not record or retain streamed content. Users are responsible for the content they transmit through the application.
+## 3. Limites e gratuidade da versão atual
 
-## 5. Service Availability
+O limite por sala é de uma transmissão de tela e até três webcams, com no máximo 12 conexões de espectadores. A tela tem alvo de até 30 FPS; as webcams, até 15 FPS. Resolução e qualidade podem ser reduzidas pelo aplicativo para controlar recursos. São limites ou alvos, não garantias de desempenho.
 
-Prims is provided on an "as is" and "as available" basis, without guarantees of uninterrupted availability, performance, or reliability.
+O PRISM não cobra assinatura ou taxa de uso nesta versão. Isso não altera custos de internet, dispositivos, Discord ou outros serviços contratados diretamente pelo usuário.
 
-## 6. Access and Termination
+O serviço opera com cotas de infraestrutura gratuita. A estimativa de aproximadamente seis horas refere-se ao consumo calculado para uma sala nas condições documentadas e com franquia diária disponível; não é garantia de sessão contínua, reserva de capacidade ou disponibilidade. Outras salas, consumo anterior, reconexões, falhas e limites dos provedores podem reduzir esse período. O serviço pode recusar conexões ou ficar indisponível ao atingir cotas. Não há cobrança automática ao usuário do PRISM para continuar após uma interrupção.
 
-Access to Prims is restricted to authorized users. The developer reserves the right to restrict, suspend, or discontinue access at any time.
+## 4. Uso permitido e responsabilidades
 
-## 7. Limitation of Liability
+Compartilhe somente conteúdo que você possa utilizar e transmitir, respeitando direitos autorais, privacidade, imagem e demais direitos de terceiros. Obtenha as autorizações necessárias das pessoas cujo conteúdo, imagem ou voz estiverem presentes na captura. O PRISM não concede licenças sobre conteúdo de terceiros.
 
-To the extent permitted by applicable law, the developer is not responsible for damages resulting from misuse, service interruptions, unauthorized sharing by users, or third-party services.
+É proibido usar o serviço para vigilância não autorizada, compartilhamentos ou gravações ilícitos, assédio, exposição indevida de dados, exploração de pessoas, fraude ou outras atividades ilegais. Também é proibido acessar salas sem autorização, obter credenciais alheias, contornar controles de acesso ou provocar sobrecarga deliberada.
 
-## 8. Changes to These Terms
+Confira o conteúdo visível e quem está na Activity antes de compartilhar. Notificações e vozes reproduzidas na aba podem fazer parte da transmissão. O aplicativo não identifica ou remove automaticamente todas as informações sensíveis.
 
-These Terms may be updated as the application evolves. The latest version will be available on this page.
+## 5. Conteúdo e privacidade
 
-## 9. Contact
+O aplicativo retransmite mídia em tempo real e não oferece gravação ou arquivo de transmissões. Mantém dados de identidade, sessão, sala e registros técnicos necessários ao funcionamento, conforme a Política de Privacidade. A ausência de gravação pelo PRISM não impede que participantes capturem ou gravem o que recebem por outros meios.
 
-For questions regarding these Terms, please contact the developer through Discord: [Discord username].
+A mídia passa pelo servidor de retransmissão. Não há promessa de criptografia ponta a ponta ou segurança absoluta. Cada participante deve respeitar a privacidade dos demais e as restrições à reprodução ou divulgação de conteúdo recebido.
+
+Política de Privacidade: https://github.com/HevMax/Prism/blob/main/Privacy_Policy
+
+## 6. Disponibilidade e encerramento de acesso
+
+O PRISM depende de navegadores, permissões, dispositivos, internet, Discord e Cloudflare. Pode haver atrasos, cortes, incompatibilidades, perda de qualidade, expiração de sessões, manutenções e interrupções. O serviço é disponibilizado conforme a capacidade existente, sem garantia de funcionamento ininterrupto ou adequação a atividades críticas.
+
+O responsável pode limitar ou suspender acessos para proteger participantes, cumprir obrigações e regras dos provedores, lidar com abuso ou administrar capacidade. O projeto pode ser alterado ou descontinuado. Quando viável, mudanças relevantes serão comunicadas pelo canal de contato ou pelo espaço de uso do aplicativo.
+
+Encerrar a transmissão ou sair pelo botão da Activity interrompe ou revoga os acessos vinculados conforme a função utilizada. Revogar o aplicativo no Discord e solicitar exclusão de dados são medidas distintas, descritas na Política de Privacidade.
+
+## 7. Responsabilidade e direitos preservados
+
+Você responde pelas decisões sobre o conteúdo transmitido e pelas autorizações necessárias. O responsável pelo PRISM continua sujeito às obrigações que lhe forem atribuídas pela legislação aplicável.
+
+Nos limites permitidos por lei, não se garante recuperação de conteúdo não gravado, disponibilidade de serviços de terceiros ou ausência de falhas de rede e dispositivos. Estes termos não excluem responsabilidade que legalmente não possa ser afastada nem obrigam o usuário a renunciar a direitos obrigatórios.
+
+## 8. Revisões e dúvidas
+
+As versões atuais destes termos e da Política de Privacidade permanecem nos mesmos endereços públicos, com suas datas de atualização. Alterações materiais devem ser informadas de forma apropriada e não autorizam, por si só, tratamentos que dependam de consentimento específico.
+
+Para dúvidas, problemas de acesso, relatos de abuso ou solicitações de privacidade, utilize o contato da seção 1. Não publique senhas, tokens ou informações sensíveis no repositório público.
+
+Termos do Discord: https://discord.com/terms
+Diretrizes da Comunidade: https://discord.com/guidelines
